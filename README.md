@@ -68,3 +68,7 @@ Linux claim is made.
 
 See [CREDITS.md](CREDITS.md), [NOTICE](NOTICE) and [DISCLAIMER.md](DISCLAIMER.md).
 No firmware, PUP/rootfs content, kernel dumps or keys are included.
+
+## Sponsor
+
+If this project helps you, consider sponsoring: https://github.com/sponsors/MasterShivnath007
